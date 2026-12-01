@@ -23,7 +23,7 @@ jobs:
       # Lets mise install the cargo-backed tools (mdbook-toc, mdbook-mermaid)
       # from prebuilt binaries instead of compiling them
       - name: Install cargo-binstall
-        uses: taiki-e/install-action@v2.88.0
+        uses: taiki-e/install-action@v2.90.11
         with:
           tool: cargo-binstall
 
